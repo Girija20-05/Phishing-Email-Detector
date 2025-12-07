@@ -1,0 +1,6 @@
+A simple Python project that detects potential phishing emails or links using keywords and URL analysis.
+## Features
+- Detects suspicious keywords like "verify", "password", "urgent".
+- Detects URLs using IP addresses instead of domains.
+- Compares sender email domain with URL domain.
+- Provides a detailed report of potential phishing indicators.
